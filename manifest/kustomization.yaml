@@ -1,0 +1,7 @@
+secretGenerator:
+- name: mysql-pass
+  literals:
+  - password=XrxZ|g8O|33'
+resources:
+  - mysql-deployment.yaml
+  - wordpress-deployment.yaml
