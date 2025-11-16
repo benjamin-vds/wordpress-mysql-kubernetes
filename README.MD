@@ -2,6 +2,8 @@
 
 using tutorial [deploying mysql and wordpress using kubernetes](https://here2serveyou.medium.com/deploying-mysql-and-wordpress-using-kubernetes-9323d905c614)
 
+The next instructions should be run in mysql-wordpress-kubernetes
+
 ## Deployment
 
 ### Apply the Secrets
